@@ -12,5 +12,6 @@ authors:
   - Changick Kim
   - J. S. Chung
 links:
+  "Paper": "https://aclanthology.org/2026.emnlp-main.2099/"
   "arXiv": "https://arxiv.org/abs/2606.18924"
 ---

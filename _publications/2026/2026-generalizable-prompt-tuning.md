@@ -4,7 +4,7 @@ date: 2026-04-01
 selected: false
 type: publication
 # tags: ["#multimodal", "#efficiency"]
-pub: "Findings of the Annual Meeting of the Association for Computational Linguistics (<strong>ACL Findings</strong>), 2026"
+pub: "Findings of the Association for Computational Linguistics: ACL (<strong>ACL Findings</strong>), 2026"
 authors:
   - Jaehyuk Jang*
   - W. Lee*
