@@ -1,10 +1,10 @@
 ---
 title: "StreamTTO: Efficient Online Test-Time Optimization for Video Depth Completion"
-date: 2026-01-01
+date: 2027-01-01
 selected: false
 type: publication
 # tags: ["#multimodal", "#safety"]
-pub: "arXiv, 2026"
+pub: "Proceedings of International Conference on Learning Representations (<strong>ICLR</strong>), 2027"
 authors:
   - M. Seo*
   - W. Lee*
